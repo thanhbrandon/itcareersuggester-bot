@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+  <category>
+    <pattern>*</pattern>
+    <template>
+        I have no answer for that. This is a Career Suggester bot. Press the "Start" button to begain. 
+        <button>
+            <text>Start</text>
+            <postback>Start</postback>
+        </button>
+    </template>
+  </category>
+
+  <category>
+      <pattern>Start</pattern>
+      <template>
+          Which statement reflects you the most?
+          <reply>
+              <text>I enjoy creating and designing things.</text>
+              <postback>Code</postback>
+          </reply>
+          <reply>
+              <text>I like solving coding challenges.</text>
+              <postback>YesCode</postback>
+          </reply>
+          <reply>
+              <text>I’m passionate about IT.</text>
+              <postback>NoCode</postback>
+          </reply>
+          <reply>
+              <text>I'm not sure.</text>
+              <postback>Code</postback>
+          </reply>
+      </template>
+  </category>  
+
+  <category>
+      <pattern>Code</pattern>
+      <template>
+          Do you want to a career where you mainly write code?
+          <reply>
+              <text>Yes, I want to code</text>
+              <postback>YesCode</postback>
+          </reply>
+          <reply>
+              <text>No, I don't want to code</text>
+              <postback>NoCode</postback>
+          </reply>
+      </template>
+  </category>  
+  
+  
+  <category>
+      <pattern>YesCode</pattern>
+      <template>
+          Are you more Creative/Artistic or more Practical/Analytical?  
+          <reply>
+              <text>Creative/Artistic</text>
+              <postback>CreativeArtistic</postback>
+          </reply>
+          <reply>
+              <text>Practical/Analytical</text>
+              <postback>PracticalAnalytical</postback>
+          </reply>
+      </template>
+  </category>
+  
+  <category>
+      <pattern>CreativeArtistic</pattern>
+      <template>
+          You should be a Web Developer!
+          A Web Developer with a creative/designer focus builds and styles websites with an emphasis on visual appeal and user experience. They combine artistic skills with technical knowledge, using HTML, CSS, JavaScript, and design tools to create layouts, colors, and interactive features that are both functional and visually engaging. This role blends creativity with problem-solving to produce sites that look great and work smoothly.
+          <reply>
+              <text>Try Again?</text>
+              <postback>Start</postback>
+          </reply>  
+      </template>
+  </category>
+  
+  <category>
+      <pattern>PracticalAnalytical</pattern>
+      <template>
+      Do you prefer building applications or analyzing data to find patterns
+          <reply>
+              <text>Building Applications</text>
+              <postback>BuildingApplications</postback>
+          </reply>
+          <reply>
+              <text>Analyzing Data</text>
+              <postback>AnalyzingData</postback>
+          </reply>      
+      </template>
+  </category>  
+  
+  <category>
+      <pattern>BuildingApplications</pattern>
+      <template>
+          You should be a Software Developer!
+          A Software Developer designs, builds, and maintains computer applications that solve problems or provide services. They write and test code, turning ideas into functional software. This role focuses on creating reliable, efficient applications that meet user needs, blending problem-solving with technical expertise.
+          <reply>
+              <text>Try Again?</text>
+              <postback>Start</postback>
+          </reply>  
+      </template>
+ </category>
+  
+  <category>
+      <pattern>AnalyzingData</pattern>
+      <template>
+          You should be a Data Scientist!
+          A Data Scientist collects, processes, and analyzes large sets of data to uncover patterns, trends, and insights. They use statistics, programming, and machine learning to solve problems and guide decisions, turning raw data into actionable knowledge. This role emphasizes critical thinking and analytical skills to make sense of complex information.
+           <reply>
+              <text>Try Again?</text>
+              <postback>Start</postback>
+          </reply>  
+      </template>
+  </category>
+  
+  <category>
+      <pattern>NoCode</pattern>
+      <template>
+          Do you prefer protecting systems from threats or helping users solve technical problems?  
+          <reply>
+              <text>Protecting Systems</text>
+              <postback>ProtectingSystems</postback>
+          </reply>
+          <reply>
+              <text>Helping Users</text>
+              <postback>HelpingUsers</postback>
+          </reply>
+      </template>
+  </category>
+  
+  <category>
+      <pattern>ProtectingSystems</pattern>
+      <template>
+          You should be a Cybersecurity Analyst!
+          A Cybersecurity Analyst safeguards computer systems, networks, and data from cyber threats. They monitor for suspicious activity, investigate security breaches, and implement protective measures like firewalls and encryption. This role focuses on proactively defending systems to ensure information remains secure.
+            <reply>
+              <text>Try Again?</text>
+              <postback>Start</postback>
+          </reply>
+      </template>
+  </category>
+  
+  <category>
+      <pattern>HelpingUsers</pattern>
+      <template>
+          You should be a IT Support Specialist!
+          An IT Support Specialist assists users by diagnosing and resolving hardware, software, and network issues. They provide technical guidance, install and configure systems, and ensure technology runs smoothly. This role emphasizes helping people solve technical problems so they can work effectively.
+          <reply>
+              <text>Try Again?</text>
+              <postback>Start</postback>
+          </reply>   
+      </template>
+  </category>
+</aiml>
