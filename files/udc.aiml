@@ -74,6 +74,10 @@
               <text>Try Again?</text>
               <postback>Start</postback>
           </reply>  
+          <reply>
+              <text>Give a Rating</text>
+              <postback>Rating</postback>
+          </reply>            
       </template>
   </category>
   
@@ -101,6 +105,10 @@
               <text>Try Again?</text>
               <postback>Start</postback>
           </reply>  
+          <reply>
+              <text>Give a Rating</text>
+              <postback>Rating</postback>
+          </reply>             
       </template>
  </category>
   
@@ -113,6 +121,10 @@
               <text>Try Again?</text>
               <postback>Start</postback>
           </reply>  
+          <reply>
+              <text>Give a Rating</text>
+              <postback>Rating</postback>
+          </reply>   
       </template>
   </category>
   
@@ -140,6 +152,10 @@
               <text>Try Again?</text>
               <postback>Start</postback>
           </reply>
+          <reply>
+              <text>Give a Rating</text>
+              <postback>Rating</postback>
+          </reply>   
       </template>
   </category>
   
@@ -152,6 +168,75 @@
               <text>Try Again?</text>
               <postback>Start</postback>
           </reply>   
+          <reply>
+              <text>Give a Rating</text>
+              <postback>Rating</postback>
+          </reply>             
       </template>
   </category>
+  
+    <category>
+      <pattern>Rating</pattern>
+      <template>
+          How would you rate your experience? (1:Bad to 5:Perfect)
+          <reply>
+              <text>1</text>
+              <postback>Rating2</postback>
+          </reply>   
+          <reply>
+              <text>2</text>
+              <postback>Rating2</postback>
+          </reply>       
+          <reply>
+              <text>3</text>
+              <postback>Rating2</postback>
+          </reply>   
+          <reply>
+              <text>4</text>
+              <postback>Rating2</postback>
+          </reply>       
+          <reply>
+              <text>5</text>
+              <postback>Rating2</postback>
+          </reply>            
+      </template>
+  </category>
+  
+  <category>
+      <pattern>Rating2</pattern>
+      <template>
+          How would you rate your career suggestion? (1:Bad to 5:Perfect)
+          <reply>
+              <text>1</text>
+              <postback>closing</postback>
+          </reply>   
+          <reply>
+              <text>2</text>
+              <postback>closing</postback>
+          </reply>       
+          <reply>
+              <text>3</text>
+              <postback>closing</postback>
+          </reply>   
+          <reply>
+              <text>4</text>
+              <postback>closing</postback>
+          </reply>       
+          <reply>
+              <text>5</text>
+              <postback>closing</postback>
+          </reply>            
+      </template>
+  </category>
+  
+  <category>
+      <pattern>closing</pattern>
+      <template>
+          Thanks for using our chatbot!
+          <reply>
+              <text>Try Again?</text>
+              <postback>Start</postback>
+          </reply>   
+      </template>
+  </category>  
 </aiml>
